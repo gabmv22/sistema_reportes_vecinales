@@ -2,7 +2,7 @@
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
 
-$conexion = new mysqli("localhost", "root", "", "mi_backend");
+$conexion = new mysqli("sql113.infinityfree.com", "if0_41222477", "123456sistema", "if0_41222477_reportes");
 
 if ($conexion->connect_error) {
     die("Error de conexión: " . $conexion->connect_error);
